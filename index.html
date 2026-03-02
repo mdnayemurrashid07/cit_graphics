@@ -19,59 +19,47 @@
   <link href="src/output.css" rel="stylesheet">
 </head>
 <body>
-  <header id="header" class="">
+  <header id="header">
       <nav class="relative">
         <div class="container py-4">
           <div class="flex items-center justify-between">
             <div class="max-w-[25%]">
-              <img src="./Images/navlogo.png" alt="Navber Logo" />
+              <img src="src/Logo.png" alt="Logo" />
             </div>
-
-            <div
-              id="nav-menu"
-              class="fixed inset-0 bg-white z-50 flex flex-col items-center justify-center gap-8 -translate-y-full transition-transform duration-300 md:static md:flex-row md:translate-y-0 md:bg-transparent md:max-w-[55%] md:justify-end"
-            >
-              <div
-                id="close-menu"
-                class="absolute top-6 right-6 text-2xl cursor-pointer md:hidden"
-              >
+            <div id="nav-menu" class="fixed inset-0 bg-white z-50 flex flex-col items-center justify-center gap-8 -translate-y-full transition-transform duration-300 md:static md:flex-row md:translate-y-0 md:bg-transparent md:max-w-[55%] md:justify-end">
+              <div id="close-menu" class="absolute top-6 right-6 text-2xl cursor-pointer md:hidden">
                 <i class="fa-solid fa-xmark"></i>
               </div>
-
               <ul class="flex flex-col md:flex-row gap-10 items-center">
-                <li><a href="#" class="nav-item">Title</a></li>
-                <li><a href="#" class="nav-item">Title</a></li>
-                <li><a href="#" class="nav-item">Title</a></li>
-                <li><a href="#" class="nav-item">Title</a></li>
-                <li><a href="#" class="nav-item">Title</a></li>
+                <li><a href="#" class="nav-item">Home</a></li>
+                <li><a href="#" class="nav-item">About</a></li>
+                <li><a href="#" class="nav-item">Courses</a></li>
+                <li><a href="#" class="nav-item">Service</a></li>
+                <li><a href="#" class="nav-item">Contact</a></li>
               </ul>
-
               <div class="md:hidden">
                 <button class="btn">
                   Get Enroll <i class="fa-solid fa-arrow-right"></i>
                 </button>
               </div>
             </div>
-
             <div class="hidden md:block max-w-[20%]">
               <button class="btn">
                 Get Enroll <i class="fa-solid fa-arrow-right"></i>
               </button>
             </div>
-
             <div id="open-menu" class="md:hidden text-2xl cursor-pointer">
               <i class="fa-solid fa-bars-staggered"></i>
             </div>
           </div>
         </div>
       </nav>
-
       <section class="hero-section">
         <div class="container">
           <div class="items-center hero-flex">
             <div class="hero-left">
               <span class="top-tittle">
-                <img src="./Images/fire.png" alt="fire" />
+                <img src="src/Fire_Image.png" alt="Fire" />
                 Some overline text will be here with excitement
               </span>
 
@@ -82,19 +70,15 @@
 
               <div class="Hero-ctabtn">
                 <button class="cta-small green">
-                  CTA Label
-                  <img src="./Images/Hero/hero-btn1.png" alt="" />
+                  CTA Label <i class="fa-solid fa-tv"></i>
                 </button>
                 <button class="cta-small orange">
-                  CTA Label
-                  <img src="./Images/Hero/hero-btn2.png" alt="" />
+                  CTA Label <i class="fa-solid fa-user-group"></i>
                 </button>
                 <button class="cta-small red">
-                  CTA Label
-                  <img src="./Images/Hero/hero-btn3.png" alt="" />
+                  CTA Label <i class="fa-solid fa-crown"></i>
                 </button>
               </div>
-
               <p class="Hero-description">
                 Lorem ipsum dolor sit amet consectetur. Orci est elit tincidunt
                 eu est at non suscipit. Felis posuere maecenas interdum sit
@@ -103,19 +87,15 @@
                 consectetur. Orci est elit tincidunt eu est at non suscipit.
                 Felis posuere maecenas interdum sit cras.
               </p>
-
               <div class="flex-buttons">
                 <button class="btn-primary">
-                  CTA Label Here
-                  <img src="./Images/Hero/hero-btn3.png" alt="" />
+                  CTA Label Here <i class="fa-solid fa-crown"></i>
                 </button>
                 <button class="btn-secondary">
-                  Download Curriculum
-                  <img src="./Images/Hero/hero-btn4.png" alt="" />
+                  Download Curriculum <i class="fa-solid fa-download"></i>
                 </button>
               </div>
             </div>
-
             <div class="hero-right">
               <div class="animated-border-box">
                 <div class="form-content">
@@ -123,35 +103,30 @@
                   <p class="form-subtitle">
                     Start building your professional career for free
                   </p>
-
                   <div class="input-group">
                     <label>Your Full Name</label>
                     <div class="input-field">
-                      <img src="./Images/user-icon.png" alt="" />
+                      <i class="fa-regular fa-user"></i>
                       <input type="text" placeholder="Enter Here" />
                     </div>
                   </div>
-
                   <div class="input-group">
                     <label>Email Address</label>
                     <div class="input-field">
-                      <img src="./Images/mail-icon.png" alt="" />
+                      <i class="fa-regular fa-envelope"></i>
                       <input type="email" placeholder="Enter Here" />
                     </div>
                   </div>
-
                   <div class="input-group">
                     <label>Phone Number</label>
                     <div class="input-field">
-                      <img src="./Images/phone-icon.png" alt="" />
+                      <i class="fa-solid fa-phone"></i>
                       <input type="tel" placeholder="Enter Here" />
                     </div>
                   </div>
-
                   <button class="submit-btn">
                     CTA Label Here <span>&rarr;</span>
                   </button>
-
                   <p class="footer-text">
                     Lorem ipsum dolor sit amet consectetur.
                   </p>
