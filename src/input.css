@@ -48,21 +48,16 @@ ul li .nav-item:hover {
   padding: 48px 0;
   background: #FFFFFF; 
 }
-
-
-
 .hero-flex {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
   gap: 40px;
 }
-
 .hero-left {
   flex: 1;
   max-width: 55%;
 }
-
 .top-tittle {
   display: inline-flex;
   align-items: center;
@@ -76,7 +71,6 @@ ul li .nav-item:hover {
   margin-bottom: 24px;
   color: var(--color-primary);
 }
-
 .Hero-title {
   font-size: 64px;
   line-height: 1.1;
@@ -84,19 +78,16 @@ ul li .nav-item:hover {
   margin-bottom: 24px;
   color: #101828;
 }
-
 .Hero-title1 {
   color: var(--color-primary);
   font-style: italic;
   display: block;
 }
-
 .Hero-ctabtn {
   display: flex;
   gap: 12px;
   margin-bottom: 24px;
 }
-
 .cta-small {
   background: #f9fafb;
   padding: 8px 16px;
@@ -107,7 +98,6 @@ ul li .nav-item:hover {
   font-size: 14px;
   cursor: pointer;
 }
-
 .cta-small.green {
   border: 1px solid #6ce9a6;
   color: #027a48;
@@ -120,19 +110,16 @@ ul li .nav-item:hover {
   border: 1px solid #fda29b;
   color: #b42318;
 }
-
 .Hero-description {
   font-size: 18px;
   line-height: 1.6;
   color: #475467;
   margin-bottom: 32px;
 }
-
 .flex-buttons {
   display: flex;
   gap: 16px;
 }
-
 .btn-primary {
   background: #e33b32;
   color: white;
@@ -145,7 +132,6 @@ ul li .nav-item:hover {
   gap: 10px;
   cursor: pointer;
 }
-
 .btn-secondary {
   background: #1D2939; 
   color: white;
@@ -158,13 +144,11 @@ ul li .nav-item:hover {
   gap: 10px;
   cursor: pointer;
 }
-
 /* Right Side Form Animation */
 .hero-right {
   flex: 1;
   max-width: 420px;
 }
-
 .animated-border-box {
   position: relative;
   padding: 3px;
@@ -173,7 +157,6 @@ ul li .nav-item:hover {
   overflow: hidden;
   box-shadow: 0px 20px 24px -4px rgba(16, 24, 40, 0.08);
 }
-
 .animated-border-box::before {
   content: "";
   position: absolute;
@@ -184,13 +167,11 @@ ul li .nav-item:hover {
   background: conic-gradient(#00ffff, #ff00ff, #ff5c00, #00ffff);
   animation: rotateBorder 4s linear infinite;
 }
-
 @keyframes rotateBorder {
   to {
     transform: rotate(360deg);
   }
 }
-
 .form-content {
   position: relative;
   background: white;
@@ -198,7 +179,6 @@ ul li .nav-item:hover {
   border-radius: 21px;
   z-index: 1;
 }
-
 .form-title {
   font-size: 24px;
   font-weight: 700;
@@ -209,7 +189,6 @@ ul li .nav-item:hover {
   color: #667085;
   margin-bottom: 24px;
 }
-
 .input-group {
   margin-bottom: 16px;
   text-align: left;
@@ -220,7 +199,6 @@ ul li .nav-item:hover {
   font-weight: 500;
   margin-bottom: 6px;
 }
-
 .input-field {
   display: flex;
   align-items: center;
@@ -229,14 +207,12 @@ ul li .nav-item:hover {
   padding: 10px 14px;
   border-radius: 8px;
 }
-
 .input-field input {
   border: none;
   outline: none;
   width: 100%;
   font-size: 14px;
 }
-
 .submit-btn {
   width: 100%;
   background: #e33b32;
@@ -257,22 +233,18 @@ ul li .nav-item:hover {
     align-items: center;
     gap: 30px;
   }
-
   .hero-left {
     max-width: 55%;
     text-align: left;
   }
-
   .hero-right {
     max-width: 420px;
     width: 100%;
   }
-
   .top-tittle, .Hero-ctabtn, .flex-buttons {
     justify-content: flex-start;
   }
 }
-
 /* --- Tablet / Medium Devices (Below 1024px) --- */
 @media (max-width: 1023px) {
   .hero-flex {
@@ -281,21 +253,17 @@ ul li .nav-item:hover {
     text-align: center;
     gap: 50px;
   }
-
   .hero-left {
     max-width: 100%;
   }
-
   .top-tittle, .Hero-ctabtn, .flex-buttons {
     justify-content: center;
   }
-
   .hero-right {
     max-width: 100%;
     width: 100%;
   }
 }
-
 /* --- Mobile / Small Devices (Below 768px) --- */
 @media (max-width: 768px) {
   .Hero-title { font-size: 38px; }
@@ -303,7 +271,6 @@ ul li .nav-item:hover {
   .flex-buttons { flex-direction: column; width: 100%; }
   .btn-primary, .btn-secondary { width: 100%; justify-content: center; }
 }
-
 /* --- Animation Fix (upor rongeen na hoy) --- */
 .animated-border-box {
   position: relative;
@@ -313,7 +280,6 @@ ul li .nav-item:hover {
   overflow: hidden;
   z-index: 0;
 }
-
 .animated-border-box::before {
   content: '';
   position: absolute;
@@ -326,7 +292,6 @@ ul li .nav-item:hover {
   animation: rotateBorder 4s linear infinite;
   z-index: -1; /* Former niche thakbe */
 }
-
 /* Form Content ke clean rakhar jonno */
 .form-content {
   position: relative;
@@ -335,51 +300,44 @@ ul li .nav-item:hover {
   border-radius: 21px;
   z-index: 1;
 }
-
 @keyframes rotateBorder {
   to { transform: rotate(360deg); }
 }
-
 /* Small Devices (Mobile, 640px and up) */
 @media (max-width: 768px) {
   .hero-section {
     padding: 32px 16px; 
   }
-
   .Hero-title {
     font-size: 40px;
   }
-
   .Hero-description {
     font-size: 16px;
   }
-
   .Hero-ctabtn {
     flex-wrap: wrap;
     justify-content: center;
   }
-
   .flex-buttons {
     flex-direction: column;
     width: 100%;
   }
-
   .btn-primary, .btn-secondary {
     width: 100%;
     justify-content: center;
   }
-
   .form-content {
     padding: 24px 16px;
   }
 }
-
 /* Extra Small Devices (Below 480px) */
 @media (max-width: 480px) {
   .Hero-title {
     font-size: 32px;
   }
-  
+  .Hero-description {
+    font-size: 14px;
+  }
   .top-tittle {
     font-size: 12px;
     padding: 6px 12px;
@@ -390,19 +348,15 @@ ul li .nav-item:hover {
   width: 300px;
   margin: 0 auto;
 }
-
 .accordion-item {
   margin-bottom: 5px;
 }
-
 .accordion-item .content {
   font-size: 12px;
 }
-
 .accordion input[type="radio"] {
   display: none;
 }
-
 .accordion .content {
   height: 0px;
   padding: 0px;
@@ -436,57 +390,46 @@ ul li .nav-item:hover {
 .accordion-header .accordion-title {
   font-size: 14px;
 }
-
 /* ===================================
    Course Module Section
 =================================== */
-
 .module-container {
   @apply relative overflow-hidden lg:pt-40 pt-24 md:pt-32 pb-20;
 }
-
 /* Background curve */
 .module-bg-curve {
   @apply absolute top-0 left-1/2 -translate-x-1/2 w-full h-full
          bg-gradient-to-t from-white from-90% md:from-90% lg:from-80%
          to-[#fbdcdc] rounded-t-full z-0;
 }
-
 /* Expanded Card */
 .module-card-expanded {
   @apply border rounded-xl p-5;
 }
-
 /* Collapsed Card */
 .module-card-collapsed {
   @apply border rounded-xl p-5 flex justify-between items-center;
 }
-
 /* Header Row */
 .module-card-header {
   @apply flex justify-between items-center;
 }
-
 /* Title Wrap */
 .module-card-title-wrap {
   @apply flex items-center gap-3;
 }
-
 /* Icon */
 .module-icon {
   @apply w-8 h-8 flex items-center justify-center rounded-md;
 }
-
 /* Title */
 .module-title {
   @apply font-semibold text-gray-800;
 }
-
 /* Description */
 .module-description {
   @apply text-sm text-gray-600 mt-4 leading-relaxed;
 }
-
 /* Color Variants */
 .module-red { @apply border-red-300; }
 .module-red .module-icon { @apply bg-red-100 text-red-500; }
@@ -507,26 +450,20 @@ ul li .nav-item:hover {
 .module-button:hover {
   @apply bg-gradient-to-r from-[#DF3636] to-[#FF8079];
 }
-
-
 /* From Uiverse.io by SivarajRathinam */ 
 .accordion {
   width: 300px;
   margin: 0 auto;
 }
-
 .accordion-item {
   margin-bottom: 5px;
 }
-
 .accordion-item .content {
   font-size: 12px;
 }
-
 .accordion input[type="radio"] {
   display: none;
 }
-
 .accordion .content {
   height: 0px;
   padding: 0px;
